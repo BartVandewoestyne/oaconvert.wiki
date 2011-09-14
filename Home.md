@@ -1,16 +1,19 @@
 # About
-Paragliding pilots need to avoid flying into airspaces.  Airspaces are described in a country's [Aeronautical Information Publication (AIP)](http://en.wikipedia.org/wiki/Aeronautical_Information_Publication).  As far as I have found, the best file format to store these airspaces is the [OpenAir file format](http://www.winpilot.com/usersguide/userairspace.asp) because the information from the AIP can quite easily be converted to OpenAir syntax.
+Paragliding and sailplane pilots need to avoid flying into airspaces.  Airspaces are described in a country's [Aeronautical Information Publication (AIP)](http://en.wikipedia.org/wiki/Aeronautical_Information_Publication).  As far as I have found, the best file format to store these airspaces is the [OpenAir file format](http://www.winpilot.com/usersguide/userairspace.asp) because the information from the AIP can quite easily be converted to OpenAir syntax.
 
-To get the airspaces from an OpenAir file onto a Garmin device as an extra (possibly transparent) map (not as tracks!), the best way I have found is to translate it to a file in [Polish Format](http://www.cgpsmapper.com/download/cGPSmapper-UsrMan-v02.5.pdf), which can then be compiled into an .img file with [cGPSmapper](http://www.cgpsmapper.com/).
+To get the airspaces from an OpenAir file onto a Garmin device as an extra (possibly transparent) map (not as tracks!), the best way I have found is to translate it to a file in [Polish Format](http://www.cgpsmapper.com/download/cGPSmapper-UsrMan-v02.5.pdf), which can then be compiled into an .img file with [cGPSmapper](http://www.cgpsmapper.com/).  Finally, the .img file can be uploaded to your Garmin device (although I still have to figure out how exactly ;-)
 
 I have currently found two tools that can convert files in OpenAir format to Polish Format:
 
 * oa2gm: http://buteo.szm.com/oa2gm/
 * some scripts from http://www.penguin.cz/~ondrap/paragliding.php
 
-I have found neither of these satisfying and decided to write my own tool, partly to freshen up my C++ programming skills.
+I have found neither of these satisfying and decided to write my own tool, partly to freshen up my C++ programming skills and to learn some new tools like git, CMake and the Boost library.
 
-My ultimate goal is to create a user-friendly command-line tool to translate OpenAir files into Polish Format.
+My ultimate goal is to create a well-written, open source, user-friendly command-line tool to translate OpenAir files into Polish Format.
 
 # Dependencies
 * libboost1.42
+* CMake 2.8 and later
+
+# Installation instructions
