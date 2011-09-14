@@ -17,3 +17,21 @@ My ultimate goal is to create a well-written, open source, user-friendly command
 * CMake 2.8 and later
 
 # Installation instructions
+
+1. Download the source code using your git client.
+2. In the top-level directory, run
+
+    cmake .
+
+   which will generate the necessary Makefiles.
+
+3. To compile, simply run
+
+    make
+
+   After compilation, the executable (oa2pm) is located in the src directory.
+
+4. Run the program with
+
+    cd src
+    ./oa2pm -o mypolish.pm myopenair.txt
