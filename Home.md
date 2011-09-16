@@ -6,6 +6,7 @@ To get the airspaces from an OpenAir file onto a Garmin device as an extra (poss
 I have currently found two tools that can convert files in OpenAir format to Polish Format:
 
 * oa2gm: http://buteo.szm.com/oa2gm/
+** Disadvantages: DA record types seem not supported...
 * some scripts from http://www.penguin.cz/~ondrap/paragliding.php
 
 I have found neither of these satisfying and decided to write my own tool, partly to freshen up my C++ programming skills and to learn some new tools like git, CMake and the Boost library.
