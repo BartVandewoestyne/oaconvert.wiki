@@ -18,6 +18,8 @@ My ultimate goal is to create a well-written, open source, user-friendly command
 
 # Installation and usage instructions
 
+Note that the current status of oa2pm is experimental.  Although most of the OpenAir syntax already gets translated to Polish format (except DB record types), there is still a lot to do!  Stay tuned!
+
 1. Download the source code using your git client.
 2. In the top-level directory, run ``cmake .`` which will generate the necessary Makefiles.
 3. To compile, simply run ``make``.  After compilation, the executable (``oa2pm``) is located in the ``src`` directory.
