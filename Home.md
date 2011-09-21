@@ -22,4 +22,4 @@ My ultimate goal is to create a well-written, open source, user-friendly command
 2. In the top-level directory, run ``cmake .`` which will generate the necessary Makefiles.
 3. To compile, simply run ``make``.  After compilation, the executable (``oa2pm``) is located in the ``src`` directory.
 4. Run the program with ``cd src; ./oa2pm ../openair_examples/AirspaceBelgium2.txt > my_output.mp``
-5. To test your file in Polish format (mypolish.pm) you can open it with [GPSMapEdit](http://www.geopainting.com/)
+5. To test your file in Polish format (``mypolish.pm``) you can open it with [GPSMapEdit](http://www.geopainting.com/)
