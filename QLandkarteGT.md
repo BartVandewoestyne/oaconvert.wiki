@@ -1,6 +1,6 @@
 # Displaying airspace maps with QLandkarteGT
 
-Below is what I try in order to get my maps (which are in Polish Format) loaded into QLandkarteGT.  I'm using cGPSmapper version 0093c (Sep 11 2007), which is the latest available version for Linux.
+Below is what I try in order to get my maps (which are in Polish Format) loaded into [QLandkarteGT](http://www.qlandkarte.org/).  I'm using cGPSmapper version 0093c (Sep 11 2007), which is the latest available version for Linux.
 
 Step 1: The Polish file of my detailed airspace map is called WEEK_BE_FRONT.mp and can be found [here](http://dl.dropbox.com/u/32340538/WEEK_BE_FRONT.mp).  I'm trying to convert it to an IMG file using:
 
