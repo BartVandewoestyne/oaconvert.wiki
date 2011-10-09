@@ -1,4 +1,4 @@
-# Installation and usage instructions
+# Installation and usage
 
 ## Dependencies
 
