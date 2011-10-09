@@ -11,4 +11,3 @@ I have currently found two tools that can convert files in OpenAir format to Pol
 I have found neither of these satisfying and decided to write my own tool, partly to freshen up my C++ programming skills and to learn some new tools like git, CMake, the Boost library and maybe Qt for an eventual graphical user interface.
 
 My ultimate goal is to create a well-written, open source, user-friendly command-line tool to translate OpenAir files into Polish Format.
-
