@@ -1,3 +1,10 @@
+# Dependencies
+
+Before you begin, it's good to know that in order to build oaconvert from source, you need some libraries and other software.  The things you need are:
+
+* libboost1.42
+* CMake 2.8 and later
+
 # Installation and usage instructions
 
 Note that the current status of oaconvert is experimental.  Although most of the OpenAir syntax already gets translated to Polish and GPX format, there is still a lot to do!  Stay tuned!
