@@ -35,12 +35,3 @@ Note that the current status of oa2pm is experimental.  Although most of the Ope
         ./oaconvert -o my_output.gpx ../openair_examples/AirspaceBelgium2.txt
 
 5. To check your file in Polish format you can open it with [GPSMapEdit](http://www.geopainting.com/en/).  To test the GPX file, you can use [QLandkarteGT](http://www.qlandkarte.org/)
-
-# This project needs your help!
-
-I am always looking for help on this project.  If you think you can help in any of these areas, feel free to contact me!
-
-* Programmers with a very good knowledge of C++ programming and Design Patterns could help in writing and debugging the C++ code.
-* People who are familiar with the KML file format or GPX files could help in writing the code for output to KML or GPX.
-* People who understand the information in the AIP and who know what an OpenAir file is, could help in setting up OpenAir files for the Belgian airspace.
-* People familiar with cgpsmapper could help in transforming the produced Polish format files to .img files and write instructions on how to put these on your Garmin device.
