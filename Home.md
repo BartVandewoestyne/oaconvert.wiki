@@ -2,6 +2,7 @@
 Paragliding and sailplane pilots need to avoid flying into airspaces.  Airspaces are described in a country's [Aeronautical Information Publication (AIP)](http://en.wikipedia.org/wiki/Aeronautical_Information_Publication).  For Belgium, the AIP can be found at [Belgocontrol's website](http://www.belgocontrol.be/) (Shortcuts -> AIS Meteo Briefing -> AIP Aeronautical Information, note that you have to register first!).  As far as I have found, the best file format to store airspaces is the [OpenAir file format](http://www.winpilot.com/usersguide/userairspace.asp) because the information from the AIP can quite easily be converted to OpenAir syntax because there is an almost one-to-one mapping between what is described in the AIP and the syntax of OpenAir files.
 
 To get the airspaces from an OpenAir file onto a Garmin device as an extra (possibly transparent) map (not as tracks!) or to visualize them in MapSource, the best way I have found is to translate the OpenAir file to a file in [Polish Format](http://www.cgpsmapper.com/download/cGPSmapper-UsrMan-v02.5.pdf), which can then be compiled into an .IMG file with [cGPSmapper](http://www.cgpsmapper.com/).  Finally, the .IMG file can be installed in MapSource and/or uploaded to your Garmin device:
+
 ![60CSX screenshot](https://github.com/BartVandewoestyne/oaconvert/blob/master/screenshots/garmin_60csx/airspaces_on_60csx.png)
 
 I have currently found two tools that can convert files in OpenAir format to Polish Format:
