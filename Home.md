@@ -12,7 +12,3 @@ I have found neither of these satisfying and decided to write my own tool, partl
 
 My ultimate goal is to create a well-written, open source, user-friendly command-line tool to translate OpenAir files into Polish Format.
 
-# Dependencies
-* libboost1.42
-* CMake 2.8 and later
-
