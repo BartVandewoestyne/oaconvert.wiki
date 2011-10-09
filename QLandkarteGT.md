@@ -1,41 +1,21 @@
 # Displaying airspace maps with QLandkarteGT
 
-Below is what I try in order to get my maps (which are in Polish Format) loaded into [QLandkarteGT](http://www.qlandkarte.org/).  I'm using cGPSmapper version 0093c (Sep 11 2007), which is the latest available version for Linux.
+Below is what I do to get my maps (which are in Polish Format) loaded into [QLandkarteGT](http://www.qlandkarte.org/).  I'm using cGPSmapper version 0093c (Sep 11 2007), which is the latest available version for Linux.
 
-Step 1: The Polish file of my detailed airspace map is called WEEK_BE_FRONT.mp and can be found [here](http://dl.dropbox.com/u/32340538/WEEK_BE_FRONT.mp).  I'm trying to convert it to an IMG file using:
+Step 1: change into the test directory:
 
-    cgpsmapper -o 00000022.img WEEK_BE_FRONT.mp
+    cd test;
 
-Step 2: I create a so-called 'preview control file' with the following content
+Step 2: run the ``convert_examples.sh`` script:
 
-    [MAP]
-    FileName=MyFileName
-    MapsourceName=MyMapsourceName
-    MapSetName=MyMapSetName
-    CDSetName=MyCDSetName
-    MapVersion=153
-    ProductCode=10
-    ID=00000001
-    Levels=1
-    Level0=13
-    Level1=12
-    [END-MAP]
+    ./convert_examples.sh
 
-    [FILES]
-    IMG=00000022.img
-    [END-FILES]
+Step 3: change into the cgpsmapper directory:
 
-and i name this file ``mypreview.mp``.
+    cd ../cgpsmapper;
 
-Step 3: I try to create the final IMG and TDB file using
+Step 4: run the make_map.sh script on your favorite Polish file:
 
-    cgpsmapper pv mypreview.mp
+    ./makemap.sh ../openair/belgium/belgium.mp
 
-but I get the error:
-
-    Processing files
-    00000022.img
-    POI info sorting
-    Error E032: Layer 0 of the map cannot be empty.
-
-If somebody could help me in solving this issue, please contact me.
+After this, you should have an .img, .reg and .TDB file which you can load in QLandkarteGT or MapSource.
