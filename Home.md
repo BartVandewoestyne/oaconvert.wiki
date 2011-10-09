@@ -3,7 +3,7 @@ Paragliding and sailplane pilots need to avoid flying into airspaces.  Airspaces
 
 To get the airspaces from an OpenAir file onto a Garmin device as an extra (possibly transparent) map (not as tracks!) or to visualize them in MapSource, the best way I have found is to translate the OpenAir file to a file in [Polish Format](http://www.cgpsmapper.com/download/cGPSmapper-UsrMan-v02.5.pdf), which can then be compiled into an .IMG file with [cGPSmapper](http://www.cgpsmapper.com/).  Finally, the .IMG file can be installed in MapSource and/or uploaded to your Garmin device:
 
-![60CSX screenshot](https://github.com/BartVandewoestyne/oaconvert/blob/master/screenshots/garmin_60csx/airspaces_on_60csx.png)
+[60CSX screenshot](https://github.com/BartVandewoestyne/oaconvert/blob/master/screenshots/garmin_60csx/airspaces_on_60csx.png)
 
 I have currently found two tools that can convert files in OpenAir format to Polish Format:
 
