@@ -13,5 +13,5 @@ I have found neither of these satisfying and decided to write my own tool, partl
 My ultimate goal is to create a well-written, open source, user-friendly command-line tool to translate OpenAir files into Polish Format.
 
 For more information, see also the following pages:
-* [We-need-your-help!)
+* [We-need-your-help!]
 * [Installing-the-airspace-maps]
