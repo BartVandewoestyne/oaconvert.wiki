@@ -1,0 +1,10 @@
+In the Downloads section of this website, you will find two files: an executable .exe file and a .zip file.  The .exe file is an executable for installation of the maps in Windows.  The .zip file contains all the maps (GPX, KML, OpenAir, Polish, Garmin formats) and is for people using Linux or Mac.
+
+# Installation of the airspace maps in Windows
+Installing the airspace maps on Windows is very easy.  First, make sure you have installed the MapSource or BaseCamp software.  Then, download the .exe installer from this website, double-click on it and follow the instructions.  During the installation process, you can choose whether you also want to install the GPX, KML, OpenAir and Polish files next to the Garmin files.  Once the installer has finished, you will find all the files under the C:\Program Files\Airspace Maps\ directory.  If you start MapSource or BaseCamp, you should be able to select and see the maps.  You can also transfer them to your Garmin device from within MapSource or BaseCamp.  To see the airspaces in 3D, you can visualize the KML-files with Google Earth.
+
+# Using the airspace maps on Linux
+Just unzip the ZIP-file that is available from this site.  On Linux, to see the airspaces, you can use your favourite tool (for example [QLandkarte GT](http://www.qlandkarte.org/)) to display the GPX-files.  If you want to see the airspaces in 3D, then visualize the KML files in Google Earth.  If you want to see the Garmin maps, use [QLandkarte GT](http://www.qlandkarte.org/).
+
+# Using the airspace maps on a Mac
+Here, you can also use the ZIP-file.  Apparently, BaseCamp exists for Mac, but I have no access to a Mac laptop so I cannot test this.  Please test and report me your progress.  You can also always use [QLandkarte GT](http://www.qlandkarte.org/) or Google Earth to visualize the GPX or KML files.
