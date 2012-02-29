@@ -29,4 +29,4 @@ Before you begin, it's good to know that in order to build oaconvert from source
 
         ./oaconvert -o my_output.kml ../openair/your_openair_file.txt
 
-5. To check your file in Polish format you can open it with [GPSMapEdit](http://www.geopainting.com/en/).  To test the GPX file, you can use [QLandkarteGT](http://www.qlandkarte.org/).  To view the KML file, use [Google Earth](http://www.google.com/earth/).
+5. To check your file in Polish format you can open it with [GPSMapEdit](http://www.geopainting.com/en/).  To test the GPX file, you can use [QLandkarte GT](http://www.qlandkarte.org/).  To view the KML file, use [Google Earth](http://www.google.com/earth/).
