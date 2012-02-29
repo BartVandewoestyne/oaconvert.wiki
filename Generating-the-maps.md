@@ -4,7 +4,7 @@ Step 1: compile oaconvert by following the instructions on [[Compiling-and-using
 
 Step 2: change into the utils directory:
 
-    cd utils;
+    cd utils
 
 Step 3: run the ``extract_maps.sh`` script:
 
@@ -12,7 +12,7 @@ Step 3: run the ``extract_maps.sh`` script:
 
 Step 4: change into the cgpsmapper directory:
 
-    cd ../cgpsmapper;
+    cd ../cgpsmapper
 
 Step 5: run the makemaps.sh script:
 
