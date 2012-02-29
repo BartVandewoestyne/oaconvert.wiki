@@ -1,7 +1,6 @@
-# Displaying airspace maps with QLandkarteGT
+# Generating airspace maps using oaconvert
 
-Below is what I do to get my maps (which are in Polish Format) loaded into [QLandkarteGT](http://www.qlandkarte.org/).  I'm using cGPSmapper version 0093c (Sep 11 2007), which is the latest available version for Linux.
-
+Step 1: follow the instructions for compiling oaconvert on [[]]
 Step 1: change into the test directory:
 
     cd test;
