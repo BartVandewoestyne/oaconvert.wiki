@@ -1,20 +1,20 @@
 # Generating airspace maps using oaconvert
 
-Step 1: follow the instructions for compiling oaconvert on [[]]
-Step 1: change into the test directory:
+Step 1: compile oaconvert by following the instructions on [[Compiling-and-using-oaconvert]]
+Step 2: change into the utils directory:
 
-    cd test;
+    cd utils;
 
-Step 2: run the ``convert_examples.sh`` script:
+Step 3: run the ``extract_maps.sh`` script:
 
-    ./convert_examples.sh
+    ./extract_maps.sh
 
-Step 3: change into the cgpsmapper directory:
+Step 4: change into the cgpsmapper directory:
 
     cd ../cgpsmapper;
 
-Step 4: run the make_map.sh script on your favorite Polish file:
+Step 5: run the makemaps.sh script:
 
-    ./makemap.sh ../openair/belgium/belgium.mp
+    ./makemaps.sh
 
-After this, you should have an .img, .reg and .TDB file which you can load in QLandkarteGT or MapSource.
+After this, all the map files (OpenAir, Polish format, KML, GPX, Garmin) are in the ../build directory.
