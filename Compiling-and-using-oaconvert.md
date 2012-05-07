@@ -7,7 +7,7 @@ Before you begin, it's good to know that in order to build oaconvert from source
 * a C++ compiler
 * GNU Make
 * CMake
-* Boost (C++ Libraries and development files)
+* Boost C++ Libraries (make sure to install both the library _**and**_ the development files)
 * CppUnit
 
 ## Installation and usage instructions
