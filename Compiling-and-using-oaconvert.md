@@ -37,7 +37,7 @@ Before you begin, it's good to know that in order to build oaconvert from source
 ### Converting all maps from the OpenAir directory at once
 1. Change into the utils directory where the extract_maps.sh is located:
 
-        cd src;
+        cd utils/
 
 2. Run the extract_maps.sh script to generate combined OpenAir, Polish and GPX files:
 
