@@ -14,7 +14,7 @@ Before you begin, it's good to know that in order to build oaconvert from source
 
 1. Download the source code using your git client.
 2. In the top-level directory, run ``cmake .`` which will generate the necessary Makefiles.
-3. To compile, simply run ``make``.  After compilation, the executable (``oaconvert``) is located in the ``src`` directory, so first change into the src directory:
+3. To compile the program and the unit tests, simply run ``make``.  After compilation, the executable (``oaconvert``) is located in the ``src`` directory, so first change into the src directory:
 
         cd src;
 
