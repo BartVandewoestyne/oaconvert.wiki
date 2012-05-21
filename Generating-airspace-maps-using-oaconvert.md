@@ -14,8 +14,8 @@ Step 4: change into the cgpsmapper directory:
 
     cd ../cgpsmapper
 
-Step 5: run the makemaps.sh script:
+Step 5: run the makemaps_individual.sh script:
 
-    ./makemaps.sh
+    ./makemaps_individual.sh
 
 After this, all the map files (OpenAir, Polish format, KML, GPX, Garmin) are in the ../build directory.
