@@ -14,8 +14,9 @@ Step 4: change into the cgpsmapper directory:
 
     cd ../cgpsmapper
 
-Step 5: run the makemaps_individual.sh script:
+Step 5: run the makemaps_individual.sh script and pass it a TYP-file:
 
-    ./makemaps_individual.sh
+    ./makemaps_individual.sh Airspace_chessboard.txt
 
-After this, all the map files (OpenAir, Polish format, KML, GPX, Garmin) are in the ../build directory.
+The Airspace_chessboard.txt is a TYP file where all your Garmin polygon and line types are defined.
+After this step, all the map files (OpenAir, Polish format, KML, GPX, Garmin) are in the ../build directory.
