@@ -18,7 +18,8 @@ My ultimate goal is to create a well-written, open source, user-friendly command
 * [[Installing-the-airspace-maps]]
 
 # Have questions?
-The main support channel for oaconvert is the [oaconvert Google group](http://groups.google.com/group/oaconvert).  If you have a question related to oaconvert, you can ask it there.  Bug reports and feature requests are also highly appreciated!
+1. Read the [[Frequently-Asked-Questions]] first.
+2. The main support channel for oaconvert is the [oaconvert Google group](http://groups.google.com/group/oaconvert).  If you have a question related to oaconvert, you can ask it there.  Bug reports and feature requests are also highly appreciated!
 
 # We need your help!
 To make this project really successfull, we need more volunteers to help us out with lots of different things.  Please read the [[We-need-your-help!]] page if you're wondering how you can contribute to this project.
