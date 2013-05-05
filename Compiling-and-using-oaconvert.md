@@ -48,10 +48,12 @@ Before you begin, it's good to know that in order to build oaconvert from source
         cd ../build/
         ls
 
-4. To also generate files for your Garmin device, change into the ``cgpsmapper`` directory and run the ``create_garmin_maps.sh`` script:
+4. To also generate files for your Garmin device, change into the ``cgpsmapper`` directory and run the ``create_garmin_maps.sh`` script with the TYP-file of your choice as argument (e.g. ``typ_file_rene.txt``) :
 
         cd ../cgpsmapper/
-        ./create_garmin_maps.sh
+        ./create_garmin_maps.sh typ_file_rene.txt
+
+   All files starting with ``type_file_`` are TYP-files that you can use.
 
 5. In Windows, open the ``create_setup.nsi`` NSIS installer script with [HM NIS EDIT](http://hmne.sourceforge.net/) and run it to create a Windows installer.
 
