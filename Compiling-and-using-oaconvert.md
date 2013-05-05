@@ -63,4 +63,4 @@ Before you begin, it's good to know that in order to build oaconvert from source
         ./create_zip_package.sh
 
 ## Viewing the generated files
-1. To check your file in Polish format you can open it with [GPSMapEdit](http://www.geopainting.com/en/).  To test the GPX file, you can use [QLandkarte GT](http://www.qlandkarte.org/).  To view the KML file, use [Google Earth](http://www.google.com/earth/).
+1. To check your file in Polish format you can open it with [GPSMapEdit](http://www.geopainting.com/).  To test the GPX file, you can use [QLandkarte GT](http://www.qlandkarte.org/).  To view the KML file, use [Google Earth](http://www.google.com/earth/).
