@@ -57,8 +57,9 @@ Before you begin, it's good to know that in order to build oaconvert from source
 
 5. In Windows, open the ``create_setup.nsi`` NSIS installer script with [HM NIS EDIT](http://hmne.sourceforge.net/) and run it to create a Windows installer.
 
-6. If you don't need a Windows installer, you can also simply create a .zip file containing all the necessary files by running the ``create_zip_package.sh`` in the ``cgpsmapper`` directory:
+6. If you don't need a Windows installer, you can also simply create a .zip file containing all the necessary files by running the ``create_zip_package.sh`` in the ``utils`` directory:
 
+        cd ../utils/
         ./create_zip_package.sh
 
 ## Viewing the generated files
