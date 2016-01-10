@@ -1,4 +1,4 @@
-# Compiling and using oaconvert
+# Compiling oaconvert
 
 ## Dependencies
 
