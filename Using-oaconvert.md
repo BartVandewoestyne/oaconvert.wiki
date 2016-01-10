@@ -2,15 +2,15 @@
 ## Converting individual files
 To generate a Polish file (with .mp extension), run the program as
 
-      ./oaconvert -o my_output.mp ../openair/your_openair_file.txt
+      oaconvert -o output.mp openair_file.txt
 
 To generate a GPX file (with .gpx extension), run the program as
 
-      ./oaconvert -o my_output.gpx ../openair/your_openair_file.txt
+      oaconvert -o output.gpx openair_file.txt
 
 To generate a KML file (with .kml extension), run the program as
 
-      ./oaconvert -o my_output.kml ../openair/your_openair_file.txt
+      oaconvert -o output.kml openair_file.txt
 
 ## Converting all maps from the OpenAir directory at once
 1. Change into the ``utils`` directory where the ``extract_maps.sh`` is located:
