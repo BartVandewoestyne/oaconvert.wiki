@@ -1,4 +1,4 @@
-# Generating airspace maps using oaconvert
+# Generating airspace maps
 
 Step 1: compile oaconvert by following the instructions on [[Compiling-oaconvert]].
 
