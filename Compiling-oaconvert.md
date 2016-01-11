@@ -1,9 +1,10 @@
 # Compiling oaconvert
 
 ## Tested platforms
-The procedure below has been tested on the following platforms:
+The procedure below has been tested (and should work) on the following platforms:
 * Cygwin 2.3.1 (64-bit installation) on Windows 7
 * Ubuntu 15.04 (Vivid Vervet)
+Please let us know if you succeeded in compiling oaconvert on other platforms too.
 
 ## Dependencies
 
