@@ -1,5 +1,10 @@
 # Compiling oaconvert
 
+## Tested platforms
+The procedure below has been tested on the following platforms:
+* Cygwin 2.3.1 (64-bit installation) on Windows 7
+* Ubuntu 15.04 (Vivid Vervet)
+
 ## Dependencies
 
 Before you begin, it's good to know that in order to build oaconvert from source, you need some libraries and other software.  The things you'll definitely need are:
