@@ -18,7 +18,7 @@ Note: On my "minimal system" installation only cmake was missing
 ## 3. Start using software collections:
 `$ scl enable devtoolset-3 bash`
 
-## 4. Follow the rest of the oaconvert/INSTALL procedure
+## 4. Follow the rest of the [oaconvert/INSTALL](https://github.com/BartVandewoestyne/oaconvert/blob/master/INSTALL) procedure
 `$ cmake .`
 
 `$ cd src`
