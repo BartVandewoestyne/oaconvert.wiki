@@ -13,7 +13,7 @@ I have found neither of these satisfying and decided to write my own tool, partl
 My ultimate goal is to create a well-written, open source, user-friendly command-line tool to translate OpenAir files into other file formats.
 
 # More information
-* [[Compiling-and-using-oaconvert]]
+* [[Compiling-oaconvert]]
 * [[Generating-airspace-maps-using-oaconvert]]
 * [[Installing-the-airspace-maps]]
 
