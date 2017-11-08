@@ -14,7 +14,7 @@ My ultimate goal is to create a well-written, open source, user-friendly command
 
 # More information
 * [[Compiling-oaconvert]]
-* [[Generating-airspace-maps-using-oaconvert]]
+* [[Generating-airspace-maps]]
 * [[Installing-the-airspace-maps]]
 
 # Have questions?
