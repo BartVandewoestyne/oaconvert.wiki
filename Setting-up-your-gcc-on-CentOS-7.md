@@ -19,9 +19,11 @@ Note: On my "minimal system" installation only cmake was missing
 `$ scl enable devtoolset-3 bash`
 
 ## 4. Follow the rest of the oaconvert/INSTALL procedure
-`$ cmake .
-$ cd src
-$ make`
+`$ cmake .`
+
+`$ cd src`
+
+`$ make`
 
 Note:
 Feel free to report any success you might have with a more recent version of devtoolset (current version seems to be -7)
