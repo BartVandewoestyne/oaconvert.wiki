@@ -7,21 +7,21 @@ It is possible to install GCC 4.9 on a CentOS/7 via the *Devtoolset-3* from SCL 
 ## 0. Install missing required packages
 \# On my "minimal system" installation only cmake was missing
 
-$ sudo yum install cmake
+`$ sudo yum install cmake`
 
 ## 1. Install the package centos-release-scl available in CentOS repository:
-$ sudo yum install centos-release-scl
+`$ sudo yum install centos-release-scl`
 
 ## 2. Install the collection:
-$ sudo yum install devtoolset-3
+`$ sudo yum install devtoolset-3`
 
 ## 3. Start using software collections:
-$ scl enable devtoolset-3 bash
+`$ scl enable devtoolset-3 bash`
 
 ## 4. Follow the rest of the oaconvert/INSTALL procedure
-$ cmake .
-$ cd src
-$ make
+`$ cmake .`
+`$ cd src`
+`$ make`
 
 Note:
 
