@@ -4,7 +4,7 @@
 The procedure below has been tested (and should work) on the following platforms:
 * Cygwin 2.3.1 (64-bit installation) on Windows 7
 * Ubuntu 15.04 (Vivid Vervet)
-* CentOS-7
+* CentOS 7 (CentOS 7 by default uses an older gcc version that does not have all the features that you need to build oaconvert.  See [[Setting up your gcc on CentOS 7]] for more information on how to setup a gcc version that is useable to compile oaconvert).
 
 Please let us know if you succeeded in compiling oaconvert on other platforms too.
 
