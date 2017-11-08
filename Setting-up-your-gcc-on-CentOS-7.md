@@ -5,7 +5,7 @@ Even recent CentOS systems are shipped whith with GCC 4.8.x < the GCC 4.9 requir
 It is possible to install GCC 4.9 on a CentOS/7 via the *Devtoolset-3* from SCL and the following procedure
 
 ## 0. Install missing required packages
-# On my "minimal system" installation only cmake was missing
+\# On my "minimal system" installation only cmake was missing
 $ sudo yum install cmake
 
 ## 1. Install the package centos-release-scl available in CentOS repository:
