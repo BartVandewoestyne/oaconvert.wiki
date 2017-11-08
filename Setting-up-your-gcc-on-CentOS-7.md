@@ -1,5 +1,3 @@
-# Compiling oaconvert on a Centos/7 system
-
 Even recent CentOS systems are shipped whith with GCC 4.8.x < the GCC 4.9 required by oaconvert.
 
 It is possible to install GCC 4.9 on a CentOS/7 via the [Devtoolset-3 from SCL](https://www.softwarecollections.org/en/scls/rhscl/devtoolset-3/) and compile oaconvert following this procedure
